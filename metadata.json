@@ -1,0 +1,5 @@
+{
+  "name": "TerapiaDoc - Sistema de Relatórios Terapêuticos",
+  "description": "Sistema completo para gestão de relatórios terapêuticos com dashboards para Pais, Administradores e Terapeutas. Inclui assinatura digital Gov.br simulada e alertas sonoros.",
+  "requestFramePermissions": []
+}
